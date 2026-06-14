@@ -1,0 +1,68 @@
+// 1px 物理像素边框（移动端 Retina 屏适配）
+@mixin hairline($color, $position: 'bottom') {
+  position: relative;
+
+  @if $position == 'bottom' {
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background: $color;
+      transform: scaleY(0.5);
+      transform-origin: 0 0;
+    }
+  } @else if $position == 'top' {
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 1px;
+      background: $color;
+      transform: scaleY(0.5);
+      transform-origin: 0 0;
+    }
+  }
+}
+
+// 多行文本省略
+@mixin text-ellipsis($line: 1) {
+  @if $line == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: $line;
+    -webkit-box-orient: vertical;
+  }
+}
+
+// 安全区域适配
+@mixin safe-area-bottom($withPadding: true) {
+  @if $withPadding {
+    padding-bottom: calc(#{$safe-area-bottom} + var(--actual-padding, 0px));
+  } @else {
+    padding-bottom: $safe-area-bottom;
+  }
+}
+
+// flex 居中
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 弹性布局
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

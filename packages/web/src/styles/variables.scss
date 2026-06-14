@@ -1,0 +1,44 @@
+// ===== 移动端适配：基于 375px 设计稿的 vw 方案 =====
+$design-width: 375;
+
+// px → vw 转换函数
+@function vw($px) {
+  @return calc($px / $design-width * 100vw);
+}
+
+// ===== 颜色变量 =====
+$color-primary: #ff4757;
+$color-text: #333333;
+$color-text-secondary: #999999;
+$color-text-light: #cccccc;
+$color-bg: #f5f5f5;
+$color-white: #ffffff;
+$color-border: #eeeeee;
+$color-success: #2ed573;
+$color-warning: #ffa502;
+$color-danger: #ff4757;
+
+// ===== 字体大小 =====
+$font-size-xs: 10px;
+$font-size-sm: 12px;
+$font-size-base: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+
+// ===== 间距 =====
+$spacing-xs: vw(4);
+$spacing-sm: vw(8);
+$spacing-base: vw(12);
+$spacing-md: vw(16);
+$spacing-lg: vw(20);
+$spacing-xl: vw(24);
+
+// ===== 圆角 =====
+$radius-sm: vw(4);
+$radius-base: vw(8);
+$radius-lg: vw(12);
+
+// ===== 安全区域（iPhone X 等异形屏） =====
+$safe-area-top: env(safe-area-inset-top);
+$safe-area-bottom: env(safe-area-inset-bottom);

@@ -1,0 +1,27 @@
+{
+  "name": "ibsw-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:admin": "pnpm --filter @ibsw/admin dev",
+    "dev:web": "pnpm --filter @ibsw/web dev",
+    "build:admin": "pnpm --filter @ibsw/admin build",
+    "build:web": "pnpm --filter @ibsw/web build",
+    "lint": "eslint packages/*/src --ext .ts,.vue --fix",
+    "format": "prettier --write \"packages/*/src/**/*.{ts,vue,scss,json}\"",
+    "typecheck": "pnpm --filter @ibsw/shared typecheck && pnpm --filter @ibsw/admin typecheck && pnpm --filter @ibsw/web typecheck"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.20.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.4.0",
+    "vue-tsc": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  }
+}

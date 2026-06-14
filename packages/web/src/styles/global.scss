@@ -1,0 +1,35 @@
+// ===== 全局工具类 =====
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-primary { color: $color-primary; }
+.text-secondary { color: $color-text-secondary; }
+.text-light { color: $color-text-light; }
+
+.mt-12 { margin-top: 12px; }
+.mb-12 { margin-bottom: 12px; }
+.mt-16 { margin-top: 16px; }
+.mb-16 { margin-bottom: 16px; }
+
+.p-12 { padding: 12px; }
+.p-16 { padding: 16px; }
+
+.bg-white { background: $color-white; }
+
+// 通用容器
+.page-container {
+  min-height: 100vh;
+  background: $color-bg;
+}
+
+.content-card {
+  background: $color-white;
+  margin-bottom: vw(10);
+  border-radius: $radius-base;
+  overflow: hidden;
+}
+
+// 按钮防重
+.btn-loading {
+  opacity: 0.6;
+  pointer-events: none;
+}

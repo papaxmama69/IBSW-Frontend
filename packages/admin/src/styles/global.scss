@@ -1,0 +1,11 @@
+// 全局通用样式
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.mt-16 { margin-top: 16px; }
+.mb-16 { margin-bottom: 16px; }
+.ml-8 { margin-left: 8px; }
+.mr-8 { margin-right: 8px; }
+
+// Element Plus 细微调整
+.el-table .el-table__header th { background-color: #f5f7fa; }
+.el-pagination { margin-top: 16px; justify-content: flex-end; }
